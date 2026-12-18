@@ -1,7 +1,4 @@
--  My name is Ayoub and i am from the german city Frankfurt am Main.
--  I’m interested in computer science and wanna do it as my profession.
--  Styling: For designing websites i use the framework tailwindcss with its plugins daisyui and postcss. I used bootstrap in the past.
--  You can reach me through my e-mail ouatalebayoub@gmail.com.
+I’m a final-year application development apprentice at NTT Germany. I build web applications with React, TypeScript and Python, with a focus on automation and access control.
 
 <!---
 Ayoub437/Ayoub437 is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
